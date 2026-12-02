@@ -8,6 +8,7 @@ UUID_FUNCS = {
     "معرف_نص": "str",
     "معرف_زمني": "uuid.uuid1",
     "معرف_بالاسم": "uuid.uuid3",
+    "معرف_من_نص": "uuid.UUID",
 }
 
 UUID_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(UUID_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
